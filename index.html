@@ -21,6 +21,69 @@
 <p>Real questions from past JEE papers. Ask first, then open the solution to check the answer.</p>
 </header>
 <main>
+<section class="day" id="d-2026-11-22" data-day="2026-11-22">
+<h2><span class="weekday">Sunday</span> <span class="date">22 November 2026</span></h2>
+<article class="question" id="subn4mvnrdnm">
+<header class="q-head">
+<p class="q-num">Question 1</p>
+<p class="q-meta"><span>Maths, Parabola</span>
+<cite>JEE Main 2025 (January session)</cite></p>
+</header>
+<div class="q-body"><p>The parabola has vertex $V\left(\dfrac{3}{2}, 3\right)$ and directrix $x+2y=0$. Its equation is</p>
+<div class="math">$$\alpha x^2+\beta y^2-\gamma xy-30x-60y+225=0$$</div>
+<p>Find the value of $\alpha+\beta+\gamma$.</p></div>
+
+<ol class="options"><li><span class="letter">A</span><span class="opt">7</span></li><li><span class="letter">B</span><span class="opt">9</span></li><li><span class="letter">C</span><span class="opt">8</span></li><li><span class="letter">D</span><span class="opt">6</span></li></ol>
+<details class="solution">
+<summary><span class="when-closed">Show solution</span><span class="when-open">Hide solution</span></summary>
+<div class="solution-body">
+<p class="answer">Answer: <strong>(B)</strong> 9</p>
+<p>Find the <strong>focus</strong> first. Then use the <strong>definition of a parabola</strong>: every point on it is the same distance from the focus as from the directrix.</p>
+<ol class="steps" start="1"><li><p>The <strong>axis</strong> of the parabola goes through the vertex and is perpendicular to the directrix $x+2y=0$. So the axis has direction $(1,2)$. Let $F_0$ be the point where the axis meets the directrix:</p><div class="math">$$F_0=\left(\tfrac{3}{2}-t,\;3-2t\right)$$</div></li><li><p>$F_0$ lies on the directrix, so it satisfies $x+2y=0$:</p><div class="math">$$\begin{aligned}
+&amp;\tfrac{3}{2}-t+6-4t=0 \\[6pt]
+&amp;\Rightarrow t=\tfrac{3}{2}
+\end{aligned}$$</div><p>This gives $F_0=(0,0)$.</p></li><li><p>The vertex is exactly halfway between $F_0$ and the <strong>focus</strong> $S$. So:</p><div class="math">$$\begin{aligned}
+S&amp;=2V-F_0 \\[6pt]
+&amp;=(3,\,6)
+\end{aligned}$$</div></li><li><p>Take any point $P(x,y)$ on the parabola. Its distance from $S$ equals its distance from the directrix:</p><div class="math">$$\sqrt{(x-3)^2+(y-6)^2}=\dfrac{|x+2y|}{\sqrt{5}}$$</div></li><li><p>Square both sides and multiply by 5:</p><div class="math">$$\begin{aligned}
+&amp;5(x-3)^2+5(y-6)^2 \\[6pt]
+&amp;=(x+2y)^2
+\end{aligned}$$</div></li><li><p>Expand both sides:</p><div class="math">$$\begin{aligned}
+&amp;5x^2+5y^2-30x-60y+225 \\[6pt]
+&amp;=x^2+4xy+4y^2
+\end{aligned}$$</div></li><li><p>Move everything to one side:</p><div class="math">$$\begin{aligned}
+&amp;4x^2+y^2-4xy \\[6pt]
+&amp;-30x-60y+225=0
+\end{aligned}$$</div></li><li><p>Compare this with the given equation. This gives $\alpha=4$, $\beta=1$ and $\gamma=4$:</p><div class="math">$$\begin{aligned}
+\alpha+\beta+\gamma&amp;=4+1+4 \\[6pt]
+&amp;=9
+\end{aligned}$$</div></li></ol>
+<button type="button" class="hide" onclick="const d=this.closest('details');d.open=false;d.scrollIntoView({block:'start'})">Hide solution</button>
+</div>
+</details>
+</article>
+<article class="question" id="n4eam1x5kvf9">
+<header class="q-head">
+<p class="q-num">Question 2</p>
+<p class="q-meta"><span>Physics, Work power energy</span>
+<cite>JEE Main 2025 (January session)</cite></p>
+</header>
+<div class="q-body"><p>A body of mass $m$ is tied to a massless string that cannot stretch, and it moves in a vertical circle of radius $R$ under gravity $g$. The other end of the string is fixed at the centre of the circle. The speed at the top of the circle is $n\sqrt{gR}$, where $n \geq 1$. What is the ratio of the body's kinetic energy at the bottom of the circle to its kinetic energy at the top?</p></div>
+
+<ol class="options"><li><span class="letter">A</span><span class="opt">$\dfrac{n^2}{n^2+4}$</span></li><li><span class="letter">B</span><span class="opt">$\dfrac{n^2+4}{n^2}$</span></li><li><span class="letter">C</span><span class="opt">$\dfrac{n+4}{n}$</span></li><li><span class="letter">D</span><span class="opt">$\dfrac{n}{n+4}$</span></li></ol>
+<details class="solution">
+<summary><span class="when-closed">Show solution</span><span class="when-open">Hide solution</span></summary>
+<div class="solution-body">
+<p class="answer">Answer: <strong>(B)</strong> $\dfrac{n^2+4}{n^2}$</p>
+<p>This is solved with <strong>conservation of energy</strong>. The string's pull is always at right angles to the motion, so it does no work. Only gravity changes the kinetic energy.</p>
+<ol class="steps" start="1"><li><p><strong>Kinetic energy at the top.</strong> Use the given speed at the top.</p><div class="math">$$v_{top}^2 = n^2 gR$$</div><div class="math">$$\begin{aligned} K_{top} &amp;= \dfrac{1}{2}m v_{top}^2 \\[6pt] &amp;= \dfrac{1}{2}m n^2 gR \end{aligned}$$</div></li><li><p><strong>Height drop.</strong> The bottom of the circle is one full diameter below the top.</p><div class="math">$$h = 2R$$</div></li><li><p><strong>Energy conservation.</strong> As the body falls through $h$, gravity adds $mgh$ to its kinetic energy.</p><div class="math">$$\begin{aligned} K_{bot} &amp;= K_{top} + mg(2R) \\[6pt] &amp;= \dfrac{1}{2}mn^2gR + 2mgR \\[6pt] &amp;= \dfrac{1}{2}mgR\,(n^2+4) \end{aligned}$$</div></li><li><p><strong>Take the ratio.</strong> The common factor $\dfrac{1}{2}mgR$ cancels.</p><div class="math">$$\begin{aligned} \dfrac{K_{bot}}{K_{top}} &amp;= \dfrac{n^2+4}{n^2} \end{aligned}$$</div></li></ol>
+<p>This matches option (B).</p>
+<button type="button" class="hide" onclick="const d=this.closest('details');d.open=false;d.scrollIntoView({block:'start'})">Hide solution</button>
+</div>
+</details>
+</article>
+</section>
+
 <section class="day" id="d-2026-11-16" data-day="2026-11-16">
 <h2><span class="weekday">Monday</span> <span class="date">16 November 2026</span></h2>
 <article class="question" id="kjbkud9g3svt">

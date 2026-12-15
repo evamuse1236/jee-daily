@@ -1,0 +1,45 @@
+<section class="day" id="d-2026-12-15" data-day="2026-12-15">
+<h2><span class="weekday">Tuesday</span> <span class="date">15 December 2026</span></h2>
+<article class="question" id="1gbvlex5ygvv">
+<header class="q-head">
+<p class="q-num">Question 1</p>
+<p class="q-meta"><span>Maths, Matrices</span>
+<cite>JEE Main 2025 (January session)</cite></p>
+</header>
+<div class="q-body"><p>Let $A=[a_{ij}]$ be a $3 \times 3$ matrix such that</p>
+<div class="math">$$A\begin{bmatrix}0\\1\\0\end{bmatrix}=\begin{bmatrix}0\\0\\1\end{bmatrix}$$</div>
+<div class="math">$$A\begin{bmatrix}4\\1\\3\end{bmatrix}=\begin{bmatrix}0\\1\\0\end{bmatrix}$$</div>
+<div class="math">$$A\begin{bmatrix}2\\1\\2\end{bmatrix}=\begin{bmatrix}1\\0\\0\end{bmatrix}$$</div>
+<p>Then $a_{23}$ equals:</p></div>
+
+<ol class="options"><li><span class="letter">A</span><span class="opt">$-1$</span></li><li><span class="letter">B</span><span class="opt">$2$</span></li><li><span class="letter">C</span><span class="opt">$1$</span></li><li><span class="letter">D</span><span class="opt">$0$</span></li></ol>
+<details class="solution">
+<summary><span class="when-closed">Show solution</span><span class="when-open">Hide solution</span></summary>
+<div class="solution-body">
+<p class="answer">Answer: <strong>(A)</strong> $-1$</p>
+<p>Only the <strong>second row</strong> of $A$ affects the second entry of each product, so we can find that row on its own.</p>
+<ol class="steps" start="1"><li><p>Let the second row of $A$ be $(p, q, r)$. Then $a_{23} = r$.</p></li><li><p>The second entry of $A\begin{bmatrix}0\\1\\0\end{bmatrix}$ is $0$. This gives:</p><div class="math">$$0p + 1q + 0r = 0 \;\Rightarrow\; q = 0$$</div></li><li><p>The second entry of $A\begin{bmatrix}4\\1\\3\end{bmatrix}$ is $1$. This gives:</p><div class="math">$$4p + q + 3r = 1$$</div><p>Since $q = 0$:</p><div class="math">$$4p + 3r = 1$$</div></li><li><p>The second entry of $A\begin{bmatrix}2\\1\\2\end{bmatrix}$ is $0$. This gives:</p><div class="math">$$2p + q + 2r = 0$$</div><p>So $p = -r$.</p></li><li><p>Put $p = -r$ into $4p + 3r = 1$:</p><div class="math">$$\begin{aligned} -4r + 3r &amp;= 1 \\[6pt] -r &amp;= 1 \\[6pt] r &amp;= -1 \end{aligned}$$</div></li><li><p><strong>Check:</strong> $p = 1$, $q = 0$, $r = -1$.</p><div class="math">$$4(1) + 0 + 3(-1) = 1 \;\checkmark$$</div><div class="math">$$2(1) + 0 + 2(-1) = 0 \;\checkmark$$</div><p>So $a_{23} = -1$.</p></li></ol>
+<button type="button" class="hide" onclick="const d=this.closest('details');d.open=false;d.scrollIntoView({block:'start'})">Hide solution</button>
+</div>
+</details>
+</article>
+<article class="question" id="trgp4upnorhs">
+<header class="q-head">
+<p class="q-num">Question 2</p>
+<p class="q-meta"><span>Maths, Determinants</span>
+<cite>JEE Main 2019 (January session)</cite></p>
+</header>
+<div class="q-body"><p>Let $A$ and $B$ be two invertible matrices of order $3 \times 3$. If $\det\left(ABA^{T}\right) = 8$ and $\det\left(AB^{-1}\right) = 8$, then $\det\left(BA^{-1}B^{T}\right)$ is equal to</p></div>
+
+<ol class="options"><li><span class="letter">A</span><span class="opt">$\dfrac{1}{4}$</span></li><li><span class="letter">B</span><span class="opt">$1$</span></li><li><span class="letter">C</span><span class="opt">$\dfrac{1}{16}$</span></li><li><span class="letter">D</span><span class="opt">$16$</span></li></ol>
+<details class="solution">
+<summary><span class="when-closed">Show solution</span><span class="when-open">Hide solution</span></summary>
+<div class="solution-body">
+<p class="answer">Answer: <strong>(C)</strong> $\dfrac{1}{16}$</p>
+<p>Use the <strong>product rule</strong> $\det(XY) = \det X \cdot \det Y$, together with $\det(X^T) = \det X$ and $\det(X^{-1}) = \dfrac{1}{\det X}$.</p>
+<ol class="steps" start="1"><li><p>Let $a = \det A$ and $b = \det B$. The first condition gives:</p><div class="math">$$\det(ABA^T) = a \cdot b \cdot a$$</div><div class="math">$$a^2 b = 8$$</div></li><li><p>The second condition gives:</p><div class="math">$$\det(AB^{-1}) = \dfrac{a}{b} = 8$$</div><p>So $a = 8b$.</p></li><li><p>Put $a = 8b$ into $a^2 b = 8$:</p><div class="math">$$\begin{aligned} (8b)^2 \cdot b &amp;= 8 \\[6pt] &amp;= 64b^3 \end{aligned}$$</div><p>So $b^3 = \dfrac{1}{8}$, which gives $b = \dfrac{1}{2}$.</p></li><li><p>Then $a = 8 \cdot \dfrac{1}{2} = 4$.</p></li><li><p>Now find the required determinant:</p><div class="math">$$\begin{aligned} \det(BA^{-1}B^T) &amp;= b \cdot \dfrac{1}{a} \cdot b \\[6pt] &amp;= \dfrac{b^2}{a} \\[6pt] &amp;= \dfrac{1/4}{4} \\[6pt] &amp;= \dfrac{1}{16} \end{aligned}$$</div></li></ol>
+<button type="button" class="hide" onclick="const d=this.closest('details');d.open=false;d.scrollIntoView({block:'start'})">Hide solution</button>
+</div>
+</details>
+</article>
+</section>

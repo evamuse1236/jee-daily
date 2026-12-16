@@ -1,0 +1,66 @@
+<section class="day" id="d-2026-12-16" data-day="2026-12-16">
+<h2><span class="weekday">Wednesday</span> <span class="date">16 December 2026</span></h2>
+<article class="question" id="hr28v07yn4au">
+<header class="q-head">
+<p class="q-num">Question 1</p>
+<p class="q-meta"><span>Maths, Determinants</span>
+<cite>JEE Main 2025 (January session)</cite></p>
+</header>
+<div class="q-body"><p>If the system of linear equations</p>
+<div class="math">$$x+y+2z=6$$</div>
+<div class="math">$$2x+3y+az=a+1$$</div>
+<div class="math">$$-x-3y+bz=2b$$</div>
+<p>where $a, b \in \mathbb{R}$, has <strong>infinitely many solutions</strong>, then $7a+3b$ is equal to:</p></div>
+
+<ol class="options"><li><span class="letter">A</span><span class="opt">16</span></li><li><span class="letter">B</span><span class="opt">12</span></li><li><span class="letter">C</span><span class="opt">22</span></li><li><span class="letter">D</span><span class="opt">9</span></li></ol>
+<details class="solution">
+<summary><span class="when-closed">Show solution</span><span class="when-open">Hide solution</span></summary>
+<div class="solution-body">
+<p class="answer">Answer: <strong>(A)</strong> 16</p>
+<p>The idea is to <strong>eliminate</strong> $x$ and $y$ until one equation in $z$ alone is left. The system has infinitely many solutions only when that equation reads $0 = 0$.</p>
+<ol class="steps" start="1"><li><p>Subtract twice the first equation from the second. This removes $x$.</p></li></ol>
+<div class="math">$$\begin{aligned} y+(a-4)z &amp;= a+1-12 \\[6pt] &amp;= a-11 \end{aligned}$$</div>
+<ol class="steps" start="2"><li><p>Add the first equation to the third. This also removes $x$.</p></li></ol>
+<div class="math">$$\begin{aligned} -2y+(b+2)z &amp;= 2b+6 \end{aligned}$$</div>
+<ol class="steps" start="3"><li><p>Add twice the equation from step 1 to the equation from step 2. This removes $y$.</p></li></ol>
+<div class="math">$$\begin{aligned} (2a+b-6)z &amp;= 2a+2b-16 \end{aligned}$$</div>
+<ol class="steps" start="4"><li><p>For <strong>infinitely many solutions</strong>, both sides of this equation must be zero. Then $z$ can take any value.</p></li></ol>
+<div class="math">$$2a+b=6$$</div>
+<div class="math">$$a+b=8$$</div>
+<ol class="steps" start="5"><li><p>Subtract the second equation from the first to get $a=-2$. Substituting back gives $b=10$.</p></li></ol>
+<div class="math">$$a=-2,\quad b=10$$</div>
+<ol class="steps" start="6"><li><p>Work out the required value.</p></li></ol>
+<div class="math">$$\begin{aligned} 7a+3b &amp;= 7(-2)+3(10) \\[6pt] &amp;= -14+30 \\[6pt] &amp;= 16 \end{aligned}$$</div>
+<button type="button" class="hide" onclick="const d=this.closest('details');d.open=false;d.scrollIntoView({block:'start'})">Hide solution</button>
+</div>
+</details>
+</article>
+<article class="question" id="fmfruqogxcwc">
+<header class="q-head">
+<p class="q-num">Question 2</p>
+<p class="q-meta"><span>Physics, Laws of motion</span>
+<cite>JEE Main 2024 (April session)</cite></p>
+</header>
+<div class="q-body"><p>A particle moves in the $x$-$y$ plane under the influence of a force $\vec{F}$, such that its linear momentum is</p>
+<div class="math">$$\vec{p}(t)=\hat{i}\cos(kt)-\hat{j}\sin(kt)$$</div>
+<p>If $k$ is a constant, what is the angle between $\vec{F}$ and $\vec{p}$?</p></div>
+
+<ol class="options"><li><span class="letter">A</span><span class="opt">$\dfrac{\pi}{4}$</span></li><li><span class="letter">B</span><span class="opt">$\dfrac{\pi}{6}$</span></li><li><span class="letter">C</span><span class="opt">$\dfrac{\pi}{2}$</span></li><li><span class="letter">D</span><span class="opt">$\dfrac{\pi}{3}$</span></li></ol>
+<details class="solution">
+<summary><span class="when-closed">Show solution</span><span class="when-open">Hide solution</span></summary>
+<div class="solution-body">
+<p class="answer">Answer: <strong>(C)</strong> $\dfrac{\pi}{2}$</p>
+<p><strong>Newton's second law</strong> says force is the rate of change of momentum. We find $\vec{F}$ from that, then use the <strong>dot product</strong> to get the angle.</p>
+<ol class="steps" start="1"><li><p>Differentiate $\vec{p}$ with respect to time to get the force.</p><div class="math">$$\vec{F}=\dfrac{d\vec{p}}{dt}$$</div><div class="math">$$\begin{aligned}
+\vec{F} &amp;= -k\sin(kt)\,\hat{i} \\[6pt]
+&amp;\quad - k\cos(kt)\,\hat{j}
+\end{aligned}$$</div></li><li><p>Take the dot product of $\vec{F}$ and $\vec{p}$. Multiply the $\hat{i}$ parts together, multiply the $\hat{j}$ parts together, then add.</p><div class="math">$$\begin{aligned}
+\vec{F}\cdot\vec{p} &amp;= -k\sin(kt)\cos(kt) \\[6pt]
+&amp;= \;+k\cos(kt)\sin(kt) \\[6pt]
+&amp;= 0
+\end{aligned}$$</div><p>(The two terms are equal and opposite, so they cancel.)</p></li><li><p>Neither vector is zero, because $|\vec{p}|=1$ and $|\vec{F}|=k$. When the dot product of two non-zero vectors is zero, they are <strong>perpendicular</strong>.</p><div class="math">$$\cos\theta = 0 \;\Rightarrow\; \theta=\dfrac{\pi}{2}$$</div></li></ol>
+<button type="button" class="hide" onclick="const d=this.closest('details');d.open=false;d.scrollIntoView({block:'start'})">Hide solution</button>
+</div>
+</details>
+</article>
+</section>
